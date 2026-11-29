@@ -1,0 +1,53 @@
+NETWORK IP ADDRESSING PLAN
+
+Parent Network: 192.168.10.0/24
+
+VLAN 30 – MANAGEMENT
+Network: 192.168.10.0/28
+Subnet Mask: 255.255.255.240
+Usable Host Range: 192.168.10.1 – 192.168.10.14
+Broadcast Address: 192.168.10.15
+
+Assigned Addresses:
+Core1: 192.168.10.1
+Core2: 192.168.10.2
+Access1: 192.168.10.3
+Access2: 192.168.10.4
+PC3: 192.168.10.5
+PC6: 192.168.10.6
+
+VLAN 10 – POS
+Network: 192.168.10.16/29
+Subnet Mask: 255.255.255.248
+Usable Host Range: 192.168.10.17 – 192.168.10.22
+Broadcast Address: 192.168.10.23
+
+Assigned Addresses:
+PC1: 192.168.10.17
+PC4: 192.168.10.18
+
+VLAN 20 – GUEST WI-FI
+Network: 192.168.10.24/29
+Subnet Mask: 255.255.255.248
+Usable Host Range: 192.168.10.25 – 192.168.10.30
+Broadcast Address: 192.168.10.31
+
+Assigned Addresses:
+PC2: 192.168.10.25
+PC5: 192.168.10.26
+
+SWITCHING CONFIGURATION
+VLAN 10: POS
+VLAN 20: Guest
+VLAN 30: Management
+Native VLAN: 1
+Trunk Encapsulation: IEEE 802.1Q
+Allowed VLANs: 10,20,30
+
+CONNECTIVITY TESTS
+PC1 to PC4: POS VLAN
+PC2 to PC5: Guest VLAN
+PC3 to PC6: Management VLAN
+
+Default gateways are not configured because this task tests
+same-VLAN connectivity only. Inter-VLAN routing is not included.
